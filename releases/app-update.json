@@ -1,10 +1,10 @@
 {
   "android": {
     "enabled": true,
-    "latestVersion": "0.3.1",
-    "latestBuild": 104,
+    "latestVersion": "0.3.2",
+    "latestBuild": 108,
     "minSupportedBuild": 10,
-    "title": "Update available",
-    "message": "A newer version of Benny Wallet is available. Please update to continue."
+    "title": "Update available · 有新版本",
+    "message": "Benny Wallet 0.3.2: save images from dApp pages to your photos, go straight back to Benny X after you approve, clearer sign-in steps, and an icon badge that counts unread notifications.\n\nBenny Wallet 0.3.2：dApp 網頁圖片可直接存到相簿；批准後自動回到 Benny X；登入步驟更清楚；App 圖示角標顯示未讀通知數量。"
   }
 }
