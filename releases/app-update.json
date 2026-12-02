@@ -1,10 +1,10 @@
 {
   "android": {
     "enabled": true,
-    "latestVersion": "0.3.2",
-    "latestBuild": 108,
+    "latestVersion": "0.3.3",
+    "latestBuild": 110,
     "minSupportedBuild": 10,
     "title": "Update available · 有新版本",
-    "message": "Benny Wallet 0.3.2: save images from dApp pages to your photos, go straight back to Benny X after you approve, clearer sign-in steps, and an icon badge that counts unread notifications.\n\nBenny Wallet 0.3.2：dApp 網頁圖片可直接存到相簿；批准後自動回到 Benny X；登入步驟更清楚；App 圖示角標顯示未讀通知數量。"
+    "message": "Benny Wallet 0.3.3: sites on Benny's verified list now show as verified when you connect or sign, and signing a Phoenix order from Benny X opens the review page right away.\n\nBenny Wallet 0.3.3：Benny 已驗證名單裡的網站，連接和簽名時都會顯示「已驗證」；從 Benny X 簽 Phoenix 下單交易時，簽名頁會馬上出現。"
   }
 }
